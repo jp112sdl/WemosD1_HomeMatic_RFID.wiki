@@ -3,4 +3,4 @@
   - [Flashen der Firmware](Flashen_der_Firmware)
 
 ### 2. Einbindung in HomeMatic
-- [Anlegen der Systemvariablen](HM_SV_anlegen)
+- [Anlegen der Systemvariablen](HomeMatic_Systemvariablen_anlegen)
