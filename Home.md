@@ -1,6 +1,6 @@
 # WemosD1 HomeMatic RFID Wiki
 
-![front](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/front.jpg)
+![rfid](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/rfid.jpg)
 
 ## Voraussetzungen:
 - Zuweisung einer festen IP für den Wemos D1 mini
@@ -14,6 +14,11 @@ Eine Systemvariable `Testvariable` würde bei Verwendung in einem Skript `dom.Ge
 
 # Viel Spaß beim Nachbauen!
 
-**Hier noch 2 Bilder der Innenansicht**
-![offen](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/offen.jpg)
+**Hier noch ein paar Bilder:**
+
+
+![offen](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/offen.jpg) 
+
+
 ![innen](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/innen.jpg)
+
