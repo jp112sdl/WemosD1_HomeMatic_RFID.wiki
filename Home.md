@@ -13,3 +13,7 @@ Beispiel:
 Eine Systemvariable `Testvariable` würde bei Verwendung in einem Skript `dom.GetObject("testvariable").Value();` zu einem Fehler führen, da `Testvariable` nicht das selbe wie `testvariable` ist.
 
 # Viel Spaß beim Nachbauen!
+
+**Hier noch 2 Bilder der Innenansicht**
+![offen](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/offen.jpg)
+![innen](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/innen.jpg)
