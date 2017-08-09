@@ -1,5 +1,7 @@
 # WemosD1 HomeMatic RFID Wiki
 
+![front](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/front.jpg)
+
 ## Voraussetzungen:
 - Zuweisung einer festen IP für den Wemos D1 mini
 - Installiertes [CUxD](https://github.com/jens-maus/cuxd/releases) Addon und ein erstelltes [Exec-Device](http://www.christian-luetgens.de/homematic/cuxd/installation/Installation.htm)
