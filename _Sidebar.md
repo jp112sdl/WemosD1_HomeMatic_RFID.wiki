@@ -4,3 +4,5 @@
 
 ### 2. Einbindung in HomeMatic
 - [Anlegen der Systemvariablen](HomeMatic_Systemvariablen_anlegen)
+- Anlegen der Programme
+  - [Alarm_scharfschaltbar](HomeMatic_Programm_Alarm_scharfschaltbar_anlegen)
