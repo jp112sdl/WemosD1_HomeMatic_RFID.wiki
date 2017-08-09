@@ -9,3 +9,5 @@ Beim Anlegen der Systemvariablen als auch bei der Verwendung der angelegten Syst
 
 Beispiel:
 Eine Systemvariable `Testvariable` würde bei Verwendung in einem Skript `dom.GetObject("testvariable").Value();` zu einem Fehler führen, da `Testvariable` nicht das selbe wie `testvariable` ist.
+
+# Viel Spaß beim Nachbauen!
