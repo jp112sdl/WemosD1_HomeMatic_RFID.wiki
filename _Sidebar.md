@@ -7,3 +7,4 @@
 - Anlegen der Programme
   - [Alarm_scharfschaltbar](HomeMatic_Programm_Alarm_scharfschaltbar_anlegen)
   - [RFID-Verarbeitung](HomeMatic_Programm_Alarmanlage_RFID_Verarbeitung_anlegen)
+  - [Alarmanlage scharf/unscharf](HomeMatic_Programm_Alarmanlage_scharf_unscharf)
