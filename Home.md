@@ -2,6 +2,14 @@
 
 ![rfid](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/rfid.jpg)
 
+## Die Idee:
+
+Realisierung einer Alarmanlage, die nicht wie bei herkömmlichen Anlagen bei Erkennung eines gültigen RFID Chips einen Schaltkontakt schließt, der sich leicht überbrücken lässt.
+
+Es wir die ID des RFID Chips "live" gegen eine in der CCU hinterlegte Liste zugelassener RFID Chip IDs geprüft und daraufhin entsprechend scharf/unscharf geschaltet.
+
+Die Kopplung an HomeMatic erfolgt dabei via WLAN.
+
 ## Voraussetzungen:
 - Zuweisung einer festen IP für den Wemos D1 mini
 - Installiertes [CUxD](https://github.com/jens-maus/cuxd/releases) Addon und ein erstelltes [Exec-Device](http://www.christian-luetgens.de/homematic/cuxd/installation/Installation.htm)
