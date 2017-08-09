@@ -6,4 +6,4 @@
 - [Anlegen der Systemvariablen](HomeMatic_Systemvariablen_anlegen)
 - Anlegen der Programme
   - [Alarm_scharfschaltbar](HomeMatic_Programm_Alarm_scharfschaltbar_anlegen)
-  - [RFID-Verarbeitung](HomeMatic_Programm_Alarmanlage_RFID-Verarbeitung_anlegen)
+  - [RFID-Verarbeitung](HomeMatic_Programm_Alarmanlage_RFID_Verarbeitung_anlegen)
