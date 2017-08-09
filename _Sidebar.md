@@ -1,9 +1,10 @@
 ### Funktionsbeschreibung
-### 1. Hardware
+- [allgemeine Funktionsübersicht](Funktionsübersicht)
+### Hardware
 - [Zusammenbau der Komponenten](Zusammenbau)
   - [Flashen der Firmware](Flashen_der_Firmware)
 
-### 2. Einbindung in HomeMatic
+### Einbindung in HomeMatic
 - [Anlegen der Systemvariablen](HomeMatic_Systemvariablen_anlegen)
 - Anlegen der Programme
   - [Alarm scharfschaltbar](HomeMatic_Programm_Alarm_scharfschaltbar_anlegen)
@@ -12,6 +13,6 @@
   - [Alarmanlage wird scharf](HomeMatic_Programm_Alarmanlage_wird_scharf_anlegen)
   - [Alarm ausgelöst](HomeMatic_Programm_Alarm_ausgeloest_anlegen)
 
-### 3. Konfiguration
+### Konfiguration
 - [Wemos D1 mini](WemosD1_WifiManager_Config)
 - [Chips/Karten zulassen](ChipIDs_ermitteln_und_zulassen)
