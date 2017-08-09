@@ -13,3 +13,4 @@
 
 ### 3. Konfiguration
 - [Wemos D1 mini](WemosD1_WifiManager_Config)
+- [Chips/Karten zulassen](ChipIDs_ermitteln_und_zulassen)
