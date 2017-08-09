@@ -10,3 +10,6 @@
   - [Alarmanlage scharf/unscharf](HomeMatic_Programm_Alarmanlage_scharf_unscharf)
   - [Alarmanlage wird scharf](HomeMatic_Programm_Alarmanlage_wird_scharf_anlegen)
   - [Alarm ausgelöst](HomeMatic_Programm_Alarm_ausgeloest_anlegen)
+
+### 3. Konfiguration
+- [Wemos D1 mini](WemosD1_WifiManager_Config)
