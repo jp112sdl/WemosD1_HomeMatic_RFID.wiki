@@ -2,7 +2,7 @@
 ### Funktionsbeschreibung
 - [allgemeine Funktionsübersicht](Funktionsübersicht)
 ### Hardware
-- [benötigte Teile](Teileliste)
+- [benötigte Bauteile](Teileliste)
 - [Zusammenbau der Komponenten](Zusammenbau)
   - [Flashen der Firmware](Flashen_der_Firmware)
 
