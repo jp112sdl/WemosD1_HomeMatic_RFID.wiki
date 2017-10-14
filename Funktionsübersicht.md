@@ -15,6 +15,6 @@
 - 3x kurzer Piepton: Chip ID nicht zugelassen
 
 ## Alarmanlage scharf/unscharf schalten
-- **Scharf schalten:** Chip so lange gegen den Leser halten, bis einer langer Piepton ertönt
+- **Scharf schalten:** Chip so lange gegen den Leser halten, bis ein langer Piepton ertönt
 
 - **Unscharf schalten:** Chip kurz gegen den Leser halten (kurzer Piepton ertönt) und sofort wieder entfernen (erneut kurzer Piepton)
