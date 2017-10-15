@@ -3,8 +3,9 @@ Name:
 
 Dieses Programm enthält das Skript zur Verarbeitung der Befehle vom Wemos D1
 
-![rfid_command-verarbeitung](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/pgm_alarmanlage_rfid-verarbeitung.png)
-
+**ACHTUNG: Die WENN-Bedingung muss auf "bei Aktualisierung auslösen" eingestellt werden!**
+<br>![rfid_command-verarbeitung](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/pgm_alarmanlage_rfid-verarbeitung.png)
+<br><br>
 Das Skript im SONST-Block sieht folgendermaßen aus:
 ```
 string incoming = dom.GetObject("RFID_command").State();
