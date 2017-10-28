@@ -5,11 +5,11 @@ Name:
 
 Das Skript im DANN-Block:
 
-`dom.GetObject("CUxD.CUX2801001:1.CMD_EXEC").State("echo 1 | /usr/bin/socat - UDP-DATAGRAM:<ip-des-wemos>:6673");`
+`dom.GetObject("CUxD.CUX2801001:1.CMD_EXEC").State("echo 1 | /usr/local/addons/cuxd/extra/socat - UDP-DATAGRAM:<ip-des-wemos>:6673");`
 
 Das Skript im SONST-Block:
 
-`dom.GetObject("CUxD.CUX2801001:1.CMD_EXEC").State("echo 0 | /usr/bin/socat - UDP-DATAGRAM:<ip-des-wemos>:6673");`
+`dom.GetObject("CUxD.CUX2801001:1.CMD_EXEC").State("echo 0 | /usr/local/addons/cuxd/extra/socat - UDP-DATAGRAM:<ip-des-wemos>:6673");`
 
 _\<ip-des-wemos\> ist dabei durch die tatsächliche IP-Adresse zu ersetzen_
 
