@@ -8,7 +8,7 @@ Dieses Programm wird ausgeführt, wenn ein Auslöser (zB Fensterkontakt wird ge�
 Skript im DANN-Block:
 
 ```
-dom.GetObject("CUxD.CUX2801001:1.CMD_EXEC").State("echo 2 | /usr/local/addons/cuxd/extra/socat - udp-sendto:<ip-des-wemos>:6673");
+dom.GetObject("CUxD.CUX2801001:1.CMD_EXEC").State("echo 2 | /usr/local/addons/cuxd/extra/socat - UDP-DATAGRAM:<ip-des-wemos>:6673");`
 ```
 
 _\<ip-des-wemos\> ist dabei durch die tatsächliche IP-Adresse zu ersetzen_
