@@ -11,7 +11,7 @@ Es kann nun am PC/Laptop nach neuen WLANs in der Umgebung gesucht werden. Nach w
 Nachdem man sich mit diesem WLAN verbunden hat, öffnet sich (je nach Betriebsystem) die Konfigurationswebseite automatisch.
 Passiert dies nicht nach ca. 20 Sekunden, ist die Seite <http://192.168.4.1> in einem Browser aufzurufen.
 
-Auf der jetzt ersichtlichen Webseite sind die Informationen wie abgebildet einzutragen:
+Auf der jetzt ersichtlichen Webseite sind die Informationen wie abgebildet einzutragen _(Bei Verwendung des RFID-Leser RDM6300 den Haken setzen bei "RDM6300 verwenden", ansonsten wird standardmäßig der MFRC522 verwendet)_:
 ![wemos-cfg](https://github.com/jp112sdl/WemosD1_HomeMatic_RFID/blob/master/Images/wemos_wifimanager_cfg.png)
 
 **Achtung: Die Namen der Variablen müssen der Schreibweise entsprechen, wie sie als HomeMatic Systemvariable erstellt wurden (auf Groß-/Kleinschreibung achten!).**
